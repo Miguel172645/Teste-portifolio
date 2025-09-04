@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portifólio - Miguel Oliveira</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="" type="image/png" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">Miguel Oliveira</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#hero" data-i18n="nav-home">Início</a></li>
+                <li><a href="#sobre" data-i18n="nav-about">Sobre</a></li>
+                <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
+                <li><a href="#Projetos" data-i18n="nav-projects">Projetos</a></li>
+                <li><a href="#contato" data-i18n="nav-contact">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="btn-lang" class="btn-lang">English</button>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-image">
+                <img src="Minha-Foto.jpg" alt="Minha foto" />
+            </div>
+
+            <div class="hero-text">
+                <h1>Olá 👋 Eu sou o <span class="Cor" data-i18n="hero-name">Miguel de Oliveira Maciel.</span></h1>
+                <p data-i18n="hero-subtitle">A tecnologia é a ponte entre o presente e o futuro.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="espaçamento">oooooooo</div>
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 data-i18n="about-title">Sobre Mim</h2>
+            <p data-i18n="about-text">
+                Olá! Sou natural de Vitória – ES, mas me considero mineiro de coração, pois moro em Minas Gerais desde
+                os 2 anos de idade.
+
+                Atualmente, sou aluno do Curso Técnico em Informática no Cotemig. Sou uma pessoa curiosa e motivada,
+                sempre interessada nas diversas possibilidades que a área de TI oferece. Busco constantemente aprender e
+                desenvolver minhas habilidades, com o objetivo de aplicar os conhecimentos adquiridos na escola em
+                projetos práticos e reais.
+
+                Sou muito responsável, comunicativo e comprometido com minhas tarefas. Além disso, sou apaixonado por
+                esportes; em 2024, tive a experiência de atuar como professor de futevôlei, o que me ajudou a
+                desenvolver liderança e disciplina. Atualmente, realizo trabalho voluntário como catequista na Igreja
+                São Judas, contribuindo para minha comunidade e aprimorando habilidades como empatia e trabalho em
+                equipe. Também sou apaixonado por Mountain Bike (MTB), praticando regularmente e participando de
+                competições para desafiar meus limites e melhorar minhas habilidades.
+
+                Acredito que essas experiências, combinadas com minha disposição para aprender, me ajudarão a escolher a
+                área de atuação ideal dentro da tecnologia e a contribuir positivamente em qualquer projeto ou equipe.
+                Estou animado para transformar meu aprendizado em experiências práticas e para crescer profissionalmente
+                na área de TI.
+            </p>
+        </div>
+    </section>
+
+    <div class="espaçamento">oooooooo</div>
+
+    <section class="educacao">
+        <h1 class="titulo-educacao" data-i18n="education-title">Educação</h1>
+        <div class="card-educacional azul">
+            <div class="info">
+                <h2 data-i18n="education-desc">
+                    Colégio Cotemig - Unidade Barroca
+                    Ensino Médio e Técnico em
+                    Informática e Programação de
+                    Computadores;
+                </h2>
+            </div>
+            <div class="status">
+                <span class="badge" data-i18n="education-status">Cursando</span>
+                <span class="data">2025 - 2026 </span>
+            </div>
+        </div>
+    </section>
+
+    <div class="espaçamento">oooooooo</div>
+
+    <section class="skills">
+        <h1 class="titulo-skills" data-i18n="skills-title">Skills</h1>
+        <div class="caixas-skills">
+            <div class="caixa">
+                <h2 data-i18n="skills-hard">Hard Skills</h2>
+                <ul>
+                    <li data-i18n="skill-html">HTML5 e CSS3 - Básico</li>
+                    <li data-i18n="skill-mysql">MySQL - Básico</li>
+                    <li data-i18n="skill-logic">Lógica de programação - Básico</li>
+                    <li data-i18n="skill-office">Pacote Office - Intermediário</li>
+                    <li data-i18n="skill-english">Inglês - Básico</li>
+                </ul>
+            </div>
+            <div class="caixa">
+                <h2 data-i18n="skills-soft">Soft Skills</h2>
+                <ul>
+                    <li data-i18n="skill-communication">Comunicação</li>
+                    <li data-i18n="skill-responsibility">Responsabilidade</li>
+                    <li data-i18n="skill-empathy">Empatia</li>
+                    <li data-i18n="skill-organization">Organização</li>
+                    <li data-i18n="skill-curiosity">Curiosidade</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="espaçamento">oooooooo</div>
+
+    <section id="cursos">
+        <h2 data-i18n="courses-title">Cursos Realizados</h2>
+        <div class="cursos-container">
+            <div class="curso-box">
+                <h3 data-i18n="course-robotics">Curso de Robótica</h3>
+                <p>2024 - Escola Sesi</p>
+            </div>
+            <div class="curso-box">
+                <h3 data-i18n="course-hardware">Fundamentos do Hardware do computador</h3>
+                <p data-i18n="course-hardware-info">Cisco Networking Academy. Finalizado em - 16 Jun 2025</p>
+            </div>
+            <div class="curso-box">
+                <h3 data-i18n="course-fair">Feira de inovação</h3>
+                <p>Minas Summit</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="projetos-container" id="Projetos">
+        <h1 class="titulo" data-i18n="projects-title">Projetos</h1>
+
+        <div class="cards-container">
+            <div class="card">
+                <h2 class="card-titulo" data-i18n="project1-title">Bravus // E-commerce</h2>
+                <p class="card-descricao" data-i18n="project1-desc">
+                    Página desenvolvida em HTML e CSS para apresentar um <br /> e-commerce.
+                </p>
+                <a href="https://miguel-dev7.github.io/E-commerce-Bravus/" class="card-link" data-i18n="project1-link">Ver Projeto</a>
+            </div>
+
+            <div class="card">
+                <h2 class="card-titulo" data-i18n="project2-title">Imóveis // E-commerce</h2>
+                <p class="card-descricao" data-i18n="project2-desc">
+                    Site construído para apresentar soluções imobiliárias de forma moderna e prática.
+                </p>
+                <a href="https://miguel-dev7.github.io/E-commerce-Im-veis-/" class="card-link" data-i18n="project2-link">Ver Projeto</a>
+            </div>
+
+            <div class="card">
+                <h2 class="card-titulo">XXXXXXXXXXXXX</h2>
+                <p class="card-descricao">XXXXXXXXXXXXX</p>
+                <a href="#" class="card-link">Ver Projeto</a>
+            </div>
+
+            <div class="card">
+                <h2 class="card-titulo">XXXXXXXXXXXXX</h2>
+                <p class="card-descricao">XXXXXXXXXXXXX</p>
+                <a href="#" class="card-link">Ver Projeto</a>
+            </div>
+
+            <div class="card">
+                <h2 class="card-titulo">XXXXXXXXXXXXX</h2>
+                <p class="card-descricao">XXXXXXXXXXXXX</p>
+                <a href="#" class="card-link">Ver Projeto</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="espaçamento">oooooooo</div>
+
+    <section class="contato">
+        <h1 class="titulo" data-i18n="contact-title">Contato</h1>
+        <div class="cartoes">
+            <div class="cartao">
+                <i class="fas fa-envelope"></i>
+                <h3 data-i18n="contact-email">Email</h3>
+                <p>victorhenriquesantanasouza@gmail.com</p>
+            </div>
+            <div class="cartao">
+                <i class="fas fa-phone-alt"></i>
+                <h3 data-i18n="contact-phone">Telefone</h3>
+                <p>(31) 98918-8805</p>
+            </div>
+            <div class="cartao">
+                <i class="fab fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+                <p>linkedin.com/in/victor-henrique-santana-de-souza-61517b279</p>
+            </div>
+            <div class="cartao">
+                <i class="fab fa-github"></i>
+                <h3>GitHub</h3>
+                <p>github.com/VictorHSSouza</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="espaçamento">oooooooo</div>
+
+    <footer>
+        <p>© 2025 Miguel de Oliveira Maciel. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
